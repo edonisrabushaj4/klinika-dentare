@@ -1,0 +1,14 @@
+node_modules
+.grok
+dist
+.output
+.vercel
+.vinxi
+screenshots
+artifacts
+attachments
+*.log
+.DS_Store
+.env
+.env.*
+
